@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+  padding: 10;
+  margin: 10;
+}
+
+body {
+  background-color: aliceblue;
+}
+
+ul {
+  font-family: Helvetica, sans-serif;
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+ul li {
+  text-decoration: none;
+  color: black;
+}
