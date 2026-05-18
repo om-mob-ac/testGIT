@@ -1,0 +1,16 @@
+[core]
+	editor = notepad
+[user]
+	name = om-mob-ac
+	email = " omar.ahmed@edu-mobilitacademy.it"
+	user = " om-mob-ac"
+[credential]
+	helper = 
+	helper = C:/Users/ml-fullstack/AppData/Local/Programs/Git/mingw64/bin/git-credential-manager.exe
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[include]
+    path = C:/git/.gitconfig
