@@ -1,0 +1,27 @@
+Esercizio 1 comandi:
+
+git init
+git config --global user.email "omar.ahmed@edu-mobilitacademy.it"
+git config --global user.name "om-mob-ac"
+git add .
+git commit -m "first commit"
+
+***aggiunto       
+<br />
+      <section>
+        <p>Competenze</p>
+      </section>
+	  
+	  
+git add .
+git commit -m "second commit"
+
+
+Esercizio 2
+git remote add origin https://github.com/om-mob-ac/testGIT.git
+git branch -M main
+git push -u origin main
+
+git add .                                                     
+git commit -m "changed readme"  
+git push
